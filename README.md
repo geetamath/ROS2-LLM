@@ -1,13 +1,63 @@
-#*Natural Language Robot Control*#
-###An LLM Agent for Commanding a Simulated Turtle in ROS2###
+# 🤖 Natural Language Robot Control
 
-This project demonstrates a natural language interface for controlling a simulated robot in ROS2, inspired by NASA JPL's ROSA (Robot
-Operating System Agent) approach. Instead of typing raw ROS2 commands, a user types plain English instructions, and an LLM-based
-agent interprets the intent and calls the appropriate ROS2 tool to move the robot.
+Control a **ROS2 Turtlesim** robot using plain English with the power of **LLMs** and **LangGraph**. Inspired by NASA JPL's **ROSA**, this project translates natural language into ROS2 actions, allowing users to interact with robots intuitively.
 
-User (natural language) → LLM Agent (LangGraph) → ROS2 Tool Call → Turtlesim Simulation → Result back to user
+## 🚀 Features
+- 🗣️ Control the turtle using natural language
+- 🤖 LLM-powered command understanding
+- 🔄 LangGraph agent for tool calling
+- 🐢 ROS2 Jazzy + Turtlesim simulation
+- 🐍 Built with Python, rclpy, LangChain, and Groq (Llama 3.3 70B)
 
-The simulated robot used here is Turtlesim, ROS2's built-in 2D robot simulator, chosen for its zero-setup simplicity and suitability for
-live demonstration. The same architecture generalizes to real robot arms or mobile robots (e.g. TurtleBot3, MoveIt2) by swapping the
-tool implementations.
+## 🏗️ Architecture
 
+```text
+User Command
+      │
+      ▼
+LLM Agent (LangGraph)
+      │
+      ▼
+ROS2 Tool Call
+      │
+      ▼
+Turtlesim (ROS2)
+      │
+      ▼
+Robot Movement
+```
+
+## 📦 Tech Stack
+- ROS2 Jazzy
+- Python
+- LangGraph
+- LangChain
+- Groq (Llama 3.3 70B)
+- Turtlesim
+
+## ▶️ Quick Start
+
+```bash
+# Start Turtlesim
+ros2 run turtlesim turtlesim_node
+
+# Run the agent
+python3 turtle_agent.py
+```
+
+Example commands:
+- `Move forward`
+- `Turn left`
+- `Go in a circle`
+- `Where is the turtle now?`
+
+## 🌟 Future Work
+- Voice-controlled robot commands
+- TurtleBot3 integration
+- MoveIt2 robot arm support
+- Vision-language robot control
+
+---
+
+**Author:** Geeta Math  
+*M.Tech Robotics & Artificial Intelligence, MSRIT*
